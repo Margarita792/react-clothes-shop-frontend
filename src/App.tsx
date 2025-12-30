@@ -1,26 +1,24 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import "./App.css";
+import Clothes from "./Clothes";
+import Category from "./Category";
+import OrderClothes from "./OrderClothes";
+import Orders from "./Orders";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import ClothesCards from "./Components/ClothesCards";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/Category" element={<Category/>} />
+          <Route path="/Clothes" element={<Clothes/>} />
+          <Route path="/OrderClothes" element={<OrderClothes/>} />
+          <Route path="/Orders" element={<Orders/>} />
+           <Route path="/ClothesCards" element={<ClothesCards/>} />
+        </Routes>
+      </BrowserRouter>
+    </>
   );
 }
-
 export default App;

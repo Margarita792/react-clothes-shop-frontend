@@ -1,0 +1,55 @@
+.wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.title {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.inner {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  width: max-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.price {
+  margin: 8px 0;
+  font-weight: bold;
+}
+
+.btn {
+  padding: 6px 12px;
+  border: none;
+  background-color: #000;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+.pagination {
+  margin: 16px 0;
+}
+
+.pageBtn {
+  margin-right: 6px;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+.pageBtn:hover {
+  background-color: #f0f0f0;
+}
